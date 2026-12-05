@@ -19,6 +19,7 @@ BrandOS is the AI brand operating system created by Quantum Branding: the produc
 - Brand MRI: https://quantumbranding.ai/mri
 - Brand diagnostic tool comparison (Signal Scan vs Brand MRI vs practice audit): https://quantumbranding.ai/blog/brand-diagnostic-tool
 - AI brand operating system: https://quantumbranding.ai/ai-brand-operating-system
+- What is BrandOS (definition page): https://quantumbranding.ai/what-is-brandos
 Disambiguation: Brand MRI by Quantum Branding is not affiliated with Vizura, a Zagreb studio, or with any other product or studio using a similar name.
 - Independent definition: "What is Brand MRI?" (SIGNAL on Substack, 2026-11-30): https://thenizzar.substack.com/p/what-is-brand-mri
 
