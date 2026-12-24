@@ -7,6 +7,7 @@ import { transform as transformCss } from 'lightningcss';
 import { fileURLToPath } from 'node:url';
 import { articles } from '../src/articles.mjs';
 import { preloadPicture } from '../src/archive/render.mjs';
+import { mandates } from '../src/acquisition.mjs';
 import { makePages } from '../src/pages.mjs';
 import { discoveryFeed } from '../src/offers.mjs';
 import { searchTitle, searchDescription } from '../src/search-titles.mjs';
@@ -61,17 +62,29 @@ function header(lang, basePath) {
 
 function footer(lang) {
   const fr = lang === 'fr';
+  const ix = fr ? 1 : 0;
   const t = (en, f) => (fr ? f : en);
-  const links = [...nav, ['/start', 'Let’s talk', 'Parlons-en'], ['/notes', 'Notes', 'Notes']]
-    .map(([p, en, f]) => `<a href="${route(p, lang)}">${t(en, f)}</a>`)
-    .join('');
+  const items = list => list.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`).join('');
+  const site = [...nav, ['/start', 'Let’s talk', 'Parlons-en'], ['/people', 'People & Perspectives', 'Rencontres & regards'], ['/notes', 'Notes & sources', 'Notes et sources']]
+    .map(([p, en, f]) => [route(p, lang), esc(t(en, f))]);
+  const instruments = [
+    ['https://quantumbranding.ai', 'BrandOS'],
+    ['https://quantumbranding.ai/mri', t('Brand MRI, the brand diagnostic', 'Brand MRI, le diagnostic de marque')],
+    ['https://nizzar.com/signal', t('SIGNAL, AI and brands, daily', 'SIGNAL, l’IA et les marques, chaque jour')],
+    ['https://quantumbranding.ai/what-is-quantum-branding', t('What is Quantum Branding', 'Qu’est-ce que Quantum Branding')],
+    ['https://quantumbranding.ai/what-is-brandos', t('What is BrandOS', 'Qu’est-ce que BrandOS')],
+    ['https://quantumbranding.ai/brandos-compared', t('BrandOS, compared', 'BrandOS, comparé')],
+    ['https://quantumbranding.ai/blog/brand-diagnostic-tool', t('Brand diagnostic tools, compared', 'Outils de diagnostic, comparés')],
+    ['https://quantumbranding.ai/blog/brand-diagnostic-cost', t('Brand diagnostic cost', 'Coût d’un diagnostic de marque')]
+  ];
   return `<footer class="site-footer">
-<p class="footer-author">Quantum Branding<br>Nizzar Ben Chekroune</p>
-<nav aria-label="${t('Footer navigation', 'Navigation de pied de page')}">${links}</nav>
-<p>${t('The independent practice of Nizzar Ben Chekroune. In English and French.', 'La pratique indépendante de Nizzar Ben Chekroune. En anglais et en français.')}<br><a href="mailto:${contactEmail}">${contactEmail}</a></p>
-<p><a href="https://quantumbranding.ai/what-is-quantum-branding">${t('What is Quantum Branding', 'Qu’est-ce que Quantum Branding')}</a> · <a href="https://quantumbranding.ai/mri">${t('Brand MRI, the brand diagnostic by Quantum Branding', 'Brand MRI, le diagnostic de marque de Quantum Branding')}</a> · <a href="https://quantumbranding.ai/blog/brand-diagnostic-tool">${t('Brand diagnostic tool, compared', 'Outil de diagnostic de marque, comparatif')}</a> · <a href="https://quantumbranding.ai/what-is-brandos">${t('What is BrandOS', 'Qu’est-ce que BrandOS')}</a> · <a href="https://quantumbranding.ai/brandos-compared">${t('BrandOS, compared', 'BrandOS, comparé')}</a> · <a href="https://quantumbranding.ai/blog/brand-diagnostic-cost">${t('Brand diagnostic cost', 'Coût d’un diagnostic de marque')}</a> · <a href="https://nizzar.com/signal">${t('SIGNAL, the daily curation on AI and brands', 'SIGNAL, la curation quotidienne sur l’IA et les marques')}</a></p>
-<p>${[['/practice/brand-strategy-consultant-for-founders', 'Brand strategy consultant for founders', 'Consultant en stratégie de marque pour fondateurs'], ['/practice/brand-positioning-consultant', 'Brand positioning consultant', 'Consultant en positionnement de marque'], ['/practice/ai-brand-strategy', 'AI brand strategy consultant', 'Consultant en stratégie de marque IA'], ['/practice/fractional-brand-strategist', 'Fractional brand strategist', 'Stratège de marque à temps partagé'], ['/practice/brand-audit-consultant', 'Brand audit consultant', 'Consultant en audit de marque'], ['/practice/brand-positioning-for-startups', 'Brand positioning for startups', 'Positionnement de marque pour startups'], ['/practice/fractional-chief-brand-officer', 'Fractional chief brand officer', 'Directeur de marque à temps partagé']].map(([p, en, f]) => `<a href="${route(p, lang)}">${t(en, f)}</a>`).join(' · ')}</p>
-<p><a href="https://nizzar.com">nizzar.com</a> · <a href="https://quantumbranding.ai">BrandOS</a><br><small>© ${new Date().getFullYear()} Quantum Branding · <a href="${route('/notes', lang)}">${t('Notes & sources', 'Notes et sources')}</a></small></p>
+<div class="footer-author"><p>Quantum Branding<br>Nizzar Ben Chekroune</p>
+<p class="footer-note">${t('An independent practice, in English and French.', 'Une pratique indépendante, en français et en anglais.')}</p>
+<p><a class="footer-mail" href="mailto:${contactEmail}">${contactEmail}</a></p></div>
+<nav aria-label="${t('Footer navigation', 'Navigation de pied de page')}"><h2>${t('The site', 'Le site')}</h2><ul>${items(site)}</ul></nav>
+<nav aria-label="${t('Mandates', 'Mandats')}"><h2>${t('Mandates', 'Mandats')}</h2><ul>${items(mandates.map(m => [route(m.path, lang), esc(m.name[ix])]))}</ul></nav>
+<nav aria-label="${t('Instruments', 'Instruments')}"><h2>${t('Instruments', 'Instruments')}</h2><ul>${items(instruments)}</ul></nav>
+<p class="footer-legal"><small>© ${new Date().getFullYear()} Quantum Branding · <a href="https://nizzar.com">nizzar.com</a></small></p>
 </footer>`;
 }
 
@@ -336,6 +349,31 @@ function jsonLd(page) {
 
 /* ------------------------------------------------------------------ shell */
 
+// Runs before the first paint. Marks the page as scripted, then names the one
+// picture that travels between a list and its case, in both directions. A
+// transition the browser skips (a second click, a back gesture) rejects its
+// promises: that is normal, so it is caught and says nothing.
+const headScript = `(d=>{d.classList.add('js');matchMedia('(prefers-reduced-motion: reduce)').matches||d.classList.add('motion-ready');
+const quiet=t=>{t&&[t.ready,t.finished,t.updateCallbackDone].forEach(p=>p&&p.catch(()=>{}))};
+const path=u=>{try{return new URL(u,location.href).pathname}catch{return''}};
+const picture=to=>{const a=[...document.querySelectorAll('.wall-item,.case-card,.finder-item a')].find(e=>path(e.href)===to&&e.querySelector('img'));return a&&a.querySelector('img')};
+const hero=()=>document.querySelector('.case-hero img');
+const carry=(t,el)=>{if(!el)return;el.style.viewTransitionName='work-image';const clear=()=>{el.style.viewTransitionName=''};t.finished.then(clear,clear)};
+const seen=el=>{if(!el)return null;const r=el.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight?el:null};
+addEventListener('pageswap',e=>{const t=e.viewTransition;if(!t)return;quiet(t);const to=e.activation&&e.activation.entry&&path(e.activation.entry.url);if(to)carry(t,seen(picture(to)||hero()))});
+addEventListener('pagereveal',e=>{const t=e.viewTransition;if(!t)return;quiet(t);const from=window.navigation&&navigation.activation&&navigation.activation.from&&path(navigation.activation.from.url);carry(t,seen(hero()||(from&&picture(from))))});
+})(document.documentElement)`.replace(/\n/g, '');
+// Pages are small and static: fetch the next one as the pointer settles on it.
+const speculation = JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/downloads/*', '/assets/*', '/audio/*', '/work/media/*'] } }, { not: { selector_matches: '[download]' } }] }, eagerness: 'moderate' }] });
+
+// French typography: the space before : ; ? ! » and after « does not break, and
+// an apostrophe is curved. Only the text of the page: never an attribute, a
+// script, a field the visitor copies from, or a quotation, which stays verbatim.
+const frenchType = (html, lang) => (lang !== 'fr' ? html : html.replace(
+  /(<(script|style|textarea|pre|blockquote)\b[\s\S]*?<\/\2>)|>([^<]+)(?=<)/g,
+  (whole, kept, tag, text) => kept || `>${text.replace(/ ([:;?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\p{L})(?:'|&#39;)(?=\p{L})/gu, '$1’')}`
+));
+
 function document_(page, pages) {
   const { basePath, lang, title, description, body } = page;
   const fr = lang === 'fr';
@@ -393,10 +431,11 @@ ${xDefault}
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/bricolage-grotesque-basic-variable.woff2" crossorigin>
 ${page.archiveProject?.cover ? preloadPicture(page.archiveProject.cover) : ''}
 <link rel="stylesheet" href="/assets/desktop.css">
-<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion-ready')</script>
+<script>${headScript}</script>
+<script type="speculationrules">${speculation}</script>
 <script type="application/ld+json">${jsonLd(page)}</script>
 <script type="module" src="/app.js" defer></script>
-<script type="module" src="/assets/desktop.mjs"></script>
+<script type="module" src="/assets/desktop.mjs" onerror="document.documentElement.classList.remove('motion-ready')"></script>
 <script type="module" src="/assets/archive.mjs"></script>
 </head>
 <body data-page="${esc(routeSlug(basePath))}" data-section="${esc(routeSection(basePath))}">
@@ -404,7 +443,7 @@ ${page.archiveProject?.cover ? preloadPicture(page.archiveProject.cover) : ''}
 ${header(lang, basePath)}
 <main id="main">
 ${breadcrumbs(basePath, lang)}
-${present(page)}
+${frenchType(present(page), lang)}
 </main>
 ${footer(lang)}
 </body>

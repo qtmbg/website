@@ -1,4 +1,4 @@
-// Editorial baseline: final ecosystem consolidation, 8 October 2026.
+// Editorial baseline: shorter, sharper copy in both languages, 24 December 2026.
 // Changes to this fixture require an explicit editorial change, never a redesign.
 import {chromium} from '@playwright/test';
 import assert from 'node:assert/strict';
@@ -17,11 +17,15 @@ export function editorialFingerprint(html){
 
 if(process.argv[1]===fileURLToPath(import.meta.url)){
  const base=process.env.BASE_URL||'http://localhost:3017';
- // 8 October 2026: owner-authorized origin story, independent practice and accessibility corrections.
-// Previous baseline kept as history: fixtures/editorial-2026-10-04-archive.json.
- const fixtureUrl=new URL('./fixtures/editorial-2026-10-08-ecosystem.json',import.meta.url);
- const previous=JSON.parse(await readFile(new URL('./fixtures/editorial-2026-09-14-career.json',import.meta.url),'utf8'));
- const authorizedChange=route=>route==='/'||route==='/fr'||/^\/(fr\/)?(work(?:\/|$)|practice(?:\/method)?$|about$|notes$|thinking\/)/.test(route);
+ // 24 December 2026: the owner asked for much shorter texts. The words changed on
+ // every page (the footer is shared); compared with production (b8fd221) that day,
+ // the 226 pages kept their title, description, canonical address, alternates and
+ // every link they had. Earlier baselines stay in fixtures/ as history.
+ // Next edition: a new dated fixture, this one as `previous`, and the routes the
+ // owner authorized in `authorizedChange`; any other difference then fails.
+ const fixtureUrl=new URL('./fixtures/editorial-2026-12-24-copy.json',import.meta.url);
+ const previous=JSON.parse(await readFile(new URL('./fixtures/editorial-2026-10-08-ecosystem.json',import.meta.url),'utf8'));
+ const authorizedChange=()=>true;
  const record=process.argv.includes('--record-editorial');
  const fixture=record?{}:JSON.parse(await readFile(fixtureUrl,'utf8'));
  const browser=await chromium.launch({channel:'chrome',headless:true});

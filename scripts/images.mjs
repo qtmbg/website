@@ -1,6 +1,9 @@
 // Renders one 1200×630 sharing image per route into public/og/.
 // Committed output, so the Vercel build never needs a browser.
+// `node scripts/images.mjs --missing` renders only the ones that do not exist yet;
+// `node scripts/images.mjs --only /practice/ai-brand-strategy …` only those routes, EN and FR.
 import { chromium } from '@playwright/test';
+import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +21,18 @@ const strip = html => String(html)
   .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
   .replace(/&quot;/g, '"').replace(/&#39;/g, "'")
   .replace(/\s+/g, ' ').trim();
+
+// What a shared card may say, best first: whole sentences within three lines,
+// then the first sentence alone, then that sentence up to its turn. The first
+// version that leaves room for the address is kept, so a card never stops in
+// the middle of a word.
+const versions = text => {
+  if (text.length <= 170) return [text];
+  const ends = [...text.matchAll(/[.!?](?=\s|$)/g)].map(match => match.index + 1);
+  const first = text.slice(0, ends[0]);
+  const turns = [...first.matchAll(/,? (?:then|puis) |\s?: /g)].map(match => `${first.slice(0, match.index)}.`);
+  return [...ends.filter(end => end <= 170).reverse().map(end => text.slice(0, end)), first, ...turns.reverse()];
+};
 
 const kicker = (basePath, lang) => {
   const fr = lang === 'fr';
@@ -63,21 +78,31 @@ h1{font-weight:800;font-size:${size}px;line-height:1.04;letter-spacing:-.025em;m
 .dock hr{width:1px;height:40px;margin:5px 2px;border:0;background:rgb(27 37 43/.15)}
 </style></head><body>
 <div class="bar"><span><b>Q</b>Quantum Branding<em>Nizzar Ben Chekroune</em></span><span>${esc(kicker(basePath, lang))}</span></div>
-<main><h1>${esc(t)}</h1><p class="desc">${esc(strip(description).slice(0, 170))}</p></main>
+<main><h1>${esc(t)}</h1><p class="desc">${esc(versions(strip(description))[0])}</p></main>
 <div class="foot"><span class="url">thequantumbranding.com${basePath === '/' ? '' : esc(lang === 'fr' ? '/fr' + basePath : basePath)}</span>
 <span class="dock"><i class="q" style="--tone:#fff"></i><hr>${tile('#3158df', '#fff', 'folder')}${tile('#1b252b', '#e8fa64', 'layers')}${tile('#e8fa64', '#1b252b', 'notes')}${tile('#22363e', '#fff', 'flask')}${tile('#e6ebef', '#3158df', 'person')}</span></div>
 </body></html>`;
 }
 
-const pages = makePages(articles);
+const missing = process.argv.includes('--missing');
+const file = entry => path.join(out, `${ogSlug(entry.basePath, entry.lang)}.png`);
+const only = process.argv.includes('--only') ? process.argv.slice(process.argv.indexOf('--only') + 1) : null;
+const pages = makePages(articles).filter(entry => (!missing || !existsSync(file(entry))) && (!only || only.includes(entry.basePath)));
 await mkdir(out, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome', headless: true });
 try {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   for (const entry of pages) {
     await page.setContent(card(entry), { waitUntil: 'load' });
-    await page.evaluate(() => document.fonts.ready);
-    await writeFile(path.join(out, `${ogSlug(entry.basePath, entry.lang)}.png`), await page.screenshot({ type: 'png' }));
+    await page.evaluate(async options => {
+      await document.fonts.ready;
+      const words = document.querySelector('.desc'), foot = document.querySelector('.foot').getBoundingClientRect().top;
+      for (const option of options) {
+        words.textContent = option;
+        if (words.getBoundingClientRect().bottom <= foot - 16) break;
+      }
+    }, versions(strip(entry.description)));
+    await writeFile(file(entry), await page.screenshot({ type: 'png' }));
   }
   console.log(`Rendered ${pages.length} sharing images → public/og/`);
 } finally {

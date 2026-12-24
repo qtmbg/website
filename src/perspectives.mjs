@@ -343,16 +343,22 @@ function perspectiveFigure(p, lang) {
   const fr = lang === 'fr';
   const t = (en, f) => (fr ? f : en);
   const lens = fr ? p.lens_fr : p.lens_en;
-  const body = p.full_original_text
-    ? p.full_original_text.map(x => `<p>${esc(x)}</p>`).join('')
-    : `<p>“${esc(p.approved_excerpt)}”</p>`;
+  // The excerpt leads; a full account stays one native disclosure away, like
+  // the profiles above it, and opens by itself when a link targets its anchor.
+  const full = p.full_original_text
+    ? `
+<details class="profile-full">
+<summary>${t('Read the full account', 'Lire le témoignage complet')}</summary>
+<blockquote lang="${esc(p.original_language)}">${p.full_original_text.map(x => `<p>${esc(x)}</p>`).join('')}</blockquote>
+</details>`
+    : '';
   const links = [
     `<a class="text-link" href="${esc(p.source_url)}" target="_blank" rel="noopener noreferrer">${t('On LinkedIn ↗', 'Sur LinkedIn ↗')}</a>`,
     p.full_source ? `<a class="text-link" href="${esc(p.full_source)}">${t('The full recommendation ↗', 'La recommandation complète ↗')}</a>` : ''
   ].filter(Boolean).join('<span aria-hidden="true"> · </span>');
   return `<figure class="perspective" id="${anchorId(p.id)}" data-perspective="${esc(p.id)}">
 ${lens ? `<p class="perspective-lens">${esc(lens)}</p>` : ''}
-<blockquote lang="${esc(p.original_language)}">${body}</blockquote>
+<blockquote lang="${esc(p.original_language)}"><p>“${esc(p.approved_excerpt)}”</p></blockquote>${full}
 <figcaption>
 <span class="perspective-author">${esc(p.author_name)}</span>
 <span class="perspective-role">${esc(p.author_title)}${p.organization ? ' · ' + esc(p.organization) : ''}</span>
