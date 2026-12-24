@@ -26,17 +26,19 @@ BASE_URL=http://localhost:3017 npm run test:visual
 | Path | What it holds |
 |---|---|
 | `src/shared.mjs` | Data model: contact, method, cases, reviews, territories, references, formats, brief builder. One source of truth for the site *and* the brochures. |
-| `src/articles.mjs` | Five essays, English and French. |
+| `src/articles.mjs` | Six essays, English and French. |
+| `src/acquisition.mjs` | The seven mandates, English and French. |
 | `src/pages.mjs` | `makePages(articles)` — the body of every route in both languages. |
 | `scripts/build.mjs` | Renders `dist/`: HTML shell, metadata, JSON-LD, sitemap, robots, method diagrams, asset copying. |
 | `scripts/meta.mjs` | Route identity: canonical URLs, OG slugs, breadcrumb chains. |
 | `scripts/seo.mjs` | Search discovery: content-hashed `lastmod`, `robots.txt`, Atom feeds, IndexNow key, Bing ownership file. Touches no copy. |
 | `scripts/indexnow.mjs` | Submits changed URLs to IndexNow. Dry run unless `--submit`. |
 | `seo/` | The public IndexNow key and the per-URL content hashes behind `lastmod`. Commit `seo/lastmod.json` with the change that moved it. |
-| `scripts/images.mjs` | One 1200×630 sharing image per route → `public/og/` (committed). |
+| `scripts/images.mjs` | One 1200×630 sharing image per route → `public/og/` (committed). `--missing` or `--only <routes>` for a part. |
+| `scripts/audio-levels.mjs` | Loudness of the two recordings → `src/audio-levels.json`. Run it after changing an mp3 (needs ffmpeg). |
 | `scripts/brochures.mjs` | The two brochure PDFs → `public/downloads/` (committed). |
 | `assets/desktop.css` | The only stylesheet: the desktop direction of 4 October 2026 (see `DESKTOP-DESIGN-2026-10-04.md`). Canonical palette, Bricolage Grotesque self-hosted in `assets/fonts/`. |
-| `assets/desktop.mjs`, `app.js` | `desktop.mjs`: clocks and calendars, dock magnification and tips, the essay player, dragging, reveals, live reduced motion. `app.js`: the mobile menu and the brief. Nothing is sent anywhere. |
+| `assets/desktop.mjs`, `collapse.mjs`, `app.js` | `desktop.mjs`: clocks and calendars, dock, the desk by hand, the voice player, reveals, live reduced motion. `collapse.mjs`: the method performed on the home page (WebGL 2, loaded as it comes near). `app.js`: the mobile menu and the brief. Nothing is sent anywhere. See `MOTION-DESIGN-2026-12-24.md`. |
 | `scripts/presentation.mjs` | Decorative markup only (desktop scene, windows, folder tabs, notes). Every addition is a wrapper or an aria-hidden duplicate. |
 | `server.mjs` | Local preview of `dist/`, mirroring Vercel’s `cleanUrls`. |
 

@@ -1,6 +1,17 @@
 // Presentation only. All editorial strings and links come from src/pages.mjs.
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { contactEmail, cases, esc, method, route } from '../src/shared.mjs';
 import { caseStudies } from '../src/cases.mjs';
+
+// The measured loudness of each recording (scripts/audio-levels.mjs), used only
+// while it still matches the file it was measured from.
+const measured = JSON.parse(readFileSync(new URL('../src/audio-levels.json', import.meta.url), 'utf8'));
+const levelsOf = lang => {
+  const file = readFileSync(new URL(`../public/audio/nizzar-introduction-${lang}.mp3`, import.meta.url));
+  return measured[lang]?.sha256 === createHash('sha256').update(file).digest('hex') ? measured[lang].levels : '';
+};
+const levels = { en: levelsOf('en'), fr: levelsOf('fr') };
 
 /* ------------------------------------------------------------- addressing */
 
@@ -113,7 +124,7 @@ const firstSentence = text => {
 function clockFace() {
   const ticks = Array.from({ length: 12 }, (_, i) => `<i class="tick${i % 3 ? '' : ' major'}" style="--t:${i * 30}deg"></i>`).join('');
   // Ten past ten until the script sets the visitor's own time.
-  return `<span class="clock-face">${ticks}<i class="hand hand-hour" style="--a:305deg"></i><i class="hand hand-minute" style="--a:60deg"></i><b class="clock-pin"></b></span>`;
+  return `<span class="clock-face">${ticks}<i class="hand hand-hour" style="--a:305deg"></i><i class="hand hand-minute" style="--a:60deg"></i><i class="hand hand-second" style="--a:0deg"></i><b class="clock-pin"></b></span>`;
 }
 
 const methodMark = i => `<i class="mark mark-${i}"><b></b><b></b><b></b></i>`;
@@ -138,23 +149,27 @@ function desktop(page) {
   // The real length of each recording, shown before playback. The player updates
   // it precisely from the audio once it loads, so this is only the first paint.
   const introDuration = t('1:18', '1:12');
-  const player = `<div class="widget widget-player" data-audio><span class="player-art" aria-hidden="true"><span class="player-wave"><i></i><i></i><i></i><i></i><i></i></span></span><span class="player-info"><span class="player-title">${esc(introTitle)}</span><span class="player-sub">${esc(introSub)}</span><span class="player-controls"><button class="control control-play" type="button" data-audio-toggle aria-label="${t('Play the introduction', 'Écouter la présentation')}" aria-pressed="false"></button></span></span><input class="player-seek" type="range" min="0" max="100" step="0.1" value="0" data-audio-seek aria-label="${t('Playback position', 'Position de lecture')}" disabled><span class="player-times"><span data-audio-current>0:00</span><span data-audio-duration>${introDuration}</span></span><audio data-audio-el preload="none"><source src="/audio/nizzar-introduction-${lang}.mp3" type="audio/mpeg"></audio></div>`;
+  const player = `<div class="widget widget-player" data-audio${levels[lang] ? ` data-levels="${levels[lang]}"` : ''}><span class="player-art" aria-hidden="true"><span class="player-wave"><i></i><i></i><i></i><i></i><i></i></span></span><span class="player-info"><span class="player-title">${esc(introTitle)}</span><span class="player-sub">${esc(introSub)}</span><span class="player-controls"><button class="control control-play" type="button" data-audio-toggle aria-label="${t('Play the introduction', 'Écouter la présentation')}" aria-pressed="false"></button></span></span><input class="player-seek" type="range" min="0" max="100" step="0.1" value="0" data-audio-seek aria-label="${t('Playback position', 'Position de lecture')}" disabled><span class="player-times"><span data-audio-current>0:00</span><span data-audio-duration>${introDuration}</span></span><audio data-audio-el preload="none"><source src="/audio/nizzar-introduction-${lang}.mp3" type="audio/mpeg"></audio></div>`;
 
-  const forecast = `<a class="widget widget-method" href="${u('/practice/method')}"><span class="method-title">The Collapse</span><span class="method-days">${method.map((m, i) => `<span class="method-day"><small>0${i + 1}</small>${methodMark(i)}<span>${esc(m.name)}</span></span>`).join('')}</span></a>`;
+  const forecast = `<a class="widget widget-method" href="${u('/practice/method')}"><span class="method-title">The Collapse</span><span class="method-days">${method.map((m, i) => `<span class="method-day">${methodMark(i)}<span>${esc(m.name)}</span></span>`).join('')}</span></a>`;
 
   // The founder card now leads with a real photograph of Nizzar speaking, on the
   // brand's signature yellow. The name stays legible over a gradient scrim.
   const founder = `<a class="widget widget-founder" href="${u('/about')}" aria-label="${t('About Nizzar Ben Chekroune', 'À propos de Nizzar Ben Chekroune')}"><img class="founder-photo" src="/portraits/nizzar-speaking-480.webp" srcset="/portraits/nizzar-speaking-320.webp 320w, /portraits/nizzar-speaking-480.webp 480w, /portraits/nizzar-speaking-640.webp 640w" sizes="(max-width:999px) 50vw, 150px" width="480" height="480" alt="Nizzar Ben Chekroune speaking on stage" loading="lazy" decoding="async"><span class="founder-name">Nizzar<br>Ben Chekroune</span><span class="founder-brand">Quantum Branding</span></a>`;
 
+  // Each folder holds a sheet that shows when it opens: the project's own
+  // picture, or a blank from the desk. Decorative, so it carries no text.
+  const print = src => `<img class="folder-sheet" src="${src}" width="38" height="27" alt="" loading="lazy" decoding="async">`;
+  const sheet = kind => `<span class="folder-sheet sheet-${kind}"></span>`;
   const folders = [
-    [u('/work/selvaggi'), 'Selvaggi'],
-    [u('/work/verne-jewels'), 'Verne Jewels'],
-    [u('/work/rapp-esen'), 'Rapp & Esen'],
-    [u('/practice/method'), 'The Collapse'],
-    [u('/thinking'), t('Thinking', 'Les idées')],
-    [u('/lab'), 'Quantum Lab']
+    [u('/work/selvaggi'), 'Selvaggi', print('/work/media/selvaggi/selvaggi-local-h-480.webp')],
+    [u('/work/verne-jewels'), 'Verne Jewels', print('/work/media/verne-jewels/verne-jewels-local-verne29-480.webp')],
+    [u('/work/rapp-esen'), 'Rapp & Esen', print('/work/media/rapp-esen/rapp-esen-flatlay-640.webp')],
+    [u('/practice/method'), 'The Collapse', sheet('note')],
+    [u('/thinking'), t('Thinking', 'Les idées'), sheet('text')],
+    [u('/lab'), 'Quantum Lab', sheet('lab')]
   ];
-  const icons = `<div class="desk-icons">${folders.map(([href, label], i) => `<a class="desk-icon" href="${href}" draggable="false" data-drag="${i}"><span class="folder"></span><span class="desk-label">${esc(label)}</span></a>`).join('')}</div>`;
+  const icons = `<div class="desk-icons">${folders.map(([href, label, inside], i) => `<a class="desk-icon" href="${href}" draggable="false" data-drag="${i}"><span class="folder" aria-hidden="true">${inside}</span><span class="desk-label">${esc(label)}</span></a>`).join('')}</div>`;
 
   const apps = [
     ['https://quantumbranding.ai', 'BrandOS', 'brandos'],
@@ -335,7 +350,10 @@ export function present(page) {
     // The cover becomes the case's table of contents, in note form.
     const toc = anchors(page).map((part, i) => `<a class="note-row" href="#${part.id}" tabindex="-1"><b>0${i + 1}</b><span>${esc(part.name)}</span></a>`).join('');
     const cover = `<div class="case-cover wrap" aria-hidden="true"><div class="case-toc"><span class="case-toc-head"><span>${esc(entry.name)}</span><span class="case-toc-tag">${esc(fact)}</span></span>${toc}</div></div>`;
-    html = replaceOnce(html, '</header>', `</header>${cover}`, 'case cover');
+    // It is pinned on the picture that opens the case, so the picture comes first.
+    const opening = /<section class="section wrap case-hero[^"]*">[\s\S]*?<\/section>|<div class="case-hero-wrap">[\s\S]*?<\/figure>\s*<\/div>/.exec(html);
+    if (!opening) throw new Error(`Presentation target changed: case picture on ${basePath}`);
+    html = html.replace(opening[0], () => `${opening[0]}${cover}`);
   }
 
   return html;

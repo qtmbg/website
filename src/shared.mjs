@@ -8,11 +8,13 @@ export const route=(path,lang)=>{
  const published=path==='/work/index'?'/work/full-index':path;
  return (lang==='fr'?'/fr':'')+(published==='/'&&lang==='fr'?'':published);
 };
+// `short` is the line on the home scene and the practice page (24 December 2026).
+// The full sentences keep feeding the method page, the diagram and the brochures.
 export const method=[
- {name:'Observe',fr:'Observer',en:'Look at what happens. Listen to customers, examine the work and separate evidence from assumptions.',bodyFr:'Regarder ce qui se passe. Écouter les clients, examiner le travail et distinguer les faits des hypothèses.'},
- {name:'Collapse',fr:'Choisir',en:'Choose the direction that deserves to exist. Make the trade-off explicit and agree on what success will look like.',bodyFr:'Choisir la direction qui mérite d’exister. Expliciter le compromis et définir ensemble le résultat attendu.'},
- {name:'Build',fr:'Construire',en:'Turn the decision into something people can use: a brand, a website, a commercial system or a working tool.',bodyFr:'Donner au choix une forme utilisable : une marque, un site, un dispositif commercial ou un outil qui fonctionne.'},
- {name:'Hold',fr:'Tenir',en:'Put the work in use. Watch what holds. Adjust what moves. Leave the team a basis for the next decision.',bodyFr:'Mettre le travail en usage. Observer ce qui tient. Ajuster ce qui bouge. Donner à l’équipe une base pour la prochaine décision.'}
+ {name:'Observe',fr:'Observer',short:['Listen, look, and separate the facts from the assumptions.','Écouter, regarder, et séparer les faits des hypothèses.'],en:'Look at what happens. Listen to customers, examine the work and separate evidence from assumptions.',bodyFr:'Regarder ce qui se passe. Écouter les clients, examiner le travail et distinguer les faits des hypothèses.'},
+ {name:'Collapse',fr:'Choisir',short:['Choose the one direction that deserves to exist.','Choisir la seule direction qui mérite d’exister.'],en:'Choose the direction that deserves to exist. Make the trade-off explicit and agree on what success will look like.',bodyFr:'Choisir la direction qui mérite d’exister. Expliciter le compromis et définir ensemble le résultat attendu.'},
+ {name:'Build',fr:'Construire',short:['Give the choice a form people can use.','Donner au choix une forme que l’on peut utiliser.'],en:'Turn the decision into something people can use: a brand, a website, a commercial system or a working tool.',bodyFr:'Donner au choix une forme utilisable : une marque, un site, un dispositif commercial ou un outil qui fonctionne.'},
+ {name:'Hold',fr:'Tenir',short:['Put it in use. Watch what holds. Adjust what moves.','Mettre en usage. Garder ce qui tient. Ajuster ce qui bouge.'],en:'Put the work in use. Watch what holds. Adjust what moves. Leave the team a basis for the next decision.',bodyFr:'Mettre le travail en usage. Observer ce qui tient. Ajuster ce qui bouge. Donner à l’équipe une base pour la prochaine décision.'}
 ];
 export const cases=[
  {slug:'selvaggi',name:'Selvaggi',type:['Brand · Digital · Commercial','Marque · Digital · Commercial'],summary:['A contractor that builds inside working hospitals. The brand said none of it.','Un constructeur qui intervient dans des hôpitaux en activité. La marque passait cette expertise sous silence.'],fact:['Ongoing engagement.','Mission en cours.'],complete:true},
@@ -29,13 +31,14 @@ export function buildBrief(values,language='en'){
  const fields=language==='fr'?[['Contexte',values.company],['Ce qui doit changer',values.change],['Le résultat recherché',values.result],['Contraintes / calendrier',values.constraints],['Contact',values.contact]]:[['Context',values.company],['What needs to change',values.change],['Desired result',values.result],['Constraints / timeline',values.constraints],['Contact',values.contact]];
  return `QUANTUM BRANDING · ${language==='fr'?'POINT DE DÉPART':'STARTING POINT'}\n\n`+fields.filter(([,v])=>v?.trim()).map(([k,v])=>`${k}\n${v.trim()}`).join('\n\n');
 }
+// [name en, name fr, sentence en, sentence fr, short line en, short line fr]
 export const territories=[
- ['Brand & Positioning','Marque & Positionnement','Choose the position, narrative and identity that express where the business is going.','Choisir le positionnement, le récit et l’identité qui expriment la direction de l’entreprise.'],
- ['Marketing & Sales','Marketing & Ventes','Clarify the offer and the path from interest to a commercial decision.','Clarifier l’offre et le chemin qui mène de l’intérêt à la décision commerciale.'],
- ['Digital & Experience','Digital & Expérience','Build a website, journey or product around what people need to do.','Construire un site, un parcours ou un produit autour de ce que les personnes doivent pouvoir faire.'],
- ['AI & Intelligent Systems','IA & Systèmes intelligents','Improve a workflow with an automation, an internal tool or a useful prototype.','Améliorer un processus avec une automatisation, un outil interne ou un prototype utile.'],
- ['AI Training & Adoption','Formation & Adoption IA','Help leaders and teams make practical choices about AI in their own work.','Aider les dirigeants et les équipes à faire des choix concrets sur l’IA dans leur travail.'],
- ['Business & Opportunity','Business & Opportunités','Investigate a market, a model or a possibility before committing resources.','Explorer un marché, un modèle ou une possibilité avant d’engager les ressources.']
+ ['Brand & Positioning','Marque & Positionnement','Choose the position, narrative and identity that express where the business is going.','Choisir le positionnement, le récit et l’identité qui expriment la direction de l’entreprise.','Position, story, identity.','Position, récit, identité.'],
+ ['Marketing & Sales','Marketing & Ventes','Clarify the offer and the path from interest to a commercial decision.','Clarifier l’offre et le chemin qui mène de l’intérêt à la décision commerciale.','From interest to a commercial decision.','De l’intérêt à la décision commerciale.'],
+ ['Digital & Experience','Digital & Expérience','Build a website, journey or product around what people need to do.','Construire un site, un parcours ou un produit autour de ce que les personnes doivent pouvoir faire.','Websites, journeys, products.','Sites, parcours, produits.'],
+ ['AI & Intelligent Systems','IA & Systèmes intelligents','Improve a workflow with an automation, an internal tool or a useful prototype.','Améliorer un processus avec une automatisation, un outil interne ou un prototype utile.','Automations, internal tools, prototypes.','Automatisations, outils internes, prototypes.'],
+ ['AI Training & Adoption','Formation & Adoption IA','Help leaders and teams make practical choices about AI in their own work.','Aider les dirigeants et les équipes à faire des choix concrets sur l’IA dans leur travail.','Practical choices, in the team’s own work.','Des choix concrets, dans le travail de l’équipe.'],
+ ['Business & Opportunity','Business & Opportunités','Investigate a market, a model or a possibility before committing resources.','Explorer un marché, un modèle ou une possibilité avant d’engager les ressources.','Investigate before committing resources.','Explorer avant d’engager les ressources.']
 ];
 export const references=[
  ['UNIDO / La Minute Creative','I designed the concept and ran the campaign for UNIDO’s La Minute Creative.','J’ai conçu le concept et mené la campagne La Minute Creative pour l’ONUDI.'],

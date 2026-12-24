@@ -171,15 +171,18 @@ function block(b, p, lang) {
   }
 }
 
-export function projectBody(p, lang, heading) {
+// `account` is the authored case, when there is one: it reads before the record.
+export function projectBody(p, lang, heading, account = '') {
   const t = L(lang);
-  const hero = p.cover && hasMedia(p.cover) ? `<section class="section wrap case-hero">${artifact(p.cover, lang, { eager: true })}</section>` : '';
+  // A portrait cover (a poster, a post) is shown whole instead of running past the screen.
+  const tall = p.cover && hasMedia(p.cover) && built[p.cover].height > built[p.cover].width * 0.9;
+  const hero = p.cover && hasMedia(p.cover) ? `<section class="section wrap case-hero${tall ? ' is-tall' : ''}">${artifact(p.cover, lang, { eager: true })}</section>` : '';
   const story = (p.blocks || [{ type: 'text', body: p.summary }, ...(p.gallery?.length ? [{ type: 'gallery', media: p.gallery }] : [])]).map(b => block(b, p, lang)).join('');
   const credits = (p.credits || []).length ? `<section class="section wrap case-block" id="project-credits"><h2 class="block-title">${t('Credits', 'Crédits')}</h2><dl class="credits">${p.credits.map(c => `<div><dt>${esc(c.name)}</dt><dd>${esc(pick(c.role, lang))}</dd></div>`).join('')}</dl></section>` : '';
   const sources = (p.sources || []).length ? `<section class="section wrap case-block" id="project-sources"><h2 class="block-title">${t('Sources', 'Sources')}</h2><ul class="source-list">${p.sources.map(s => `<li>${s.url ? `<a href="${esc(s.url)}">${esc(pick(s.label, lang))}</a>` : esc(pick(s.label, lang))}${s.note ? ` · ${esc(pick(s.note, lang))}` : ''}</li>`).join('')}</ul></section>` : '';
   const related = (p.related || []).map(slug => bySlug.get(slug)).filter(Boolean);
   const more = related.length ? `<section class="section wrap case-block is-paper"><h2 class="block-title is-wide">${t('Related work', 'Travaux liés')}</h2><ul class="finder-grid">${related.map(r => finderItem(r, lang)).join('')}</ul></section>` : '';
-  return `<div class="archive-case"><nav class="case-tabs wrap" aria-label="${t('Project sections', 'Sections du projet')}"><a href="#project-facts">${t('Facts', 'Faits')}</a><a href="#project-evidence">${t('Work and evidence', 'Travail et preuves')}</a>${credits ? `<a href="#project-credits">${t('Credits', 'Crédits')}</a>` : ''}${sources ? `<a href="#project-sources">${t('Sources', 'Sources')}</a>` : ''}</nav>` + heading + hero + `<section class="section wrap case-block is-info" id="project-facts">${infoPanel(p, lang)}</section><div id="project-evidence">` + story + `</div>` + credits + sources + more + `</div>`;
+  return `<div class="archive-case"><nav class="case-tabs wrap" aria-label="${t('Project sections', 'Sections du projet')}">${account ? `<a href="#project-account">${t('The case', 'Le cas')}</a>` : ''}<a href="#project-facts">${t('Facts', 'Faits')}</a><a href="#project-evidence">${t('Work and evidence', 'Travail et preuves')}</a>${credits ? `<a href="#project-credits">${t('Credits', 'Crédits')}</a>` : ''}${sources ? `<a href="#project-sources">${t('Sources', 'Sources')}</a>` : ''}</nav>` + heading + hero + `<section class="section wrap case-block is-info" id="project-facts">${infoPanel(p, lang)}</section>${account ? `<div id="project-account">${account}</div>` : ''}<div id="project-evidence">` + story + `</div>` + credits + sources + more + `</div>`;
 }
 
 /* ------------------------------------------------ home: selected work */

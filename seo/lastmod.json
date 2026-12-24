@@ -1,850 +1,906 @@
 {
   "https://thequantumbranding.com/": {
-    "hash": "c5649973d0958b3e49f8fa7508c10c3c",
-    "date": "2026-10-18"
+    "hash": "e45309e4de5fc3ac142df8757a3a364a",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/about": {
-    "hash": "b00e9b098987b7c8a6ec711b4524a79c",
-    "date": "2026-10-18"
+    "hash": "ab044384865ba285c9776c09565459a7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr": {
-    "hash": "e4d8f75040f76b81f8527bbbad7f8aa2",
-    "date": "2026-10-18"
+    "hash": "77bb2b5fd5d1ceed93daabdb430b1281",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/about": {
-    "hash": "1e8e783c5c4487afc6dc4c7501d8e3db",
-    "date": "2026-10-18"
+    "hash": "df8bd107febf3b513c3d3db2c23a79ec",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/lab": {
-    "hash": "c9dc96c2585a4a53fabf08fcbbec7d4d",
-    "date": "2026-10-18"
+    "hash": "0f080615354b7675b8c5ab5f1d00e31e",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/lab/signal-scan": {
-    "hash": "a5e7c5f3ddc24259e1ceb7e4d74044fb",
-    "date": "2026-10-18"
+    "hash": "fe7ce6c04661d45aff255bdca3245ddb",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/lab/the-brief-before-the-brief": {
-    "hash": "d7fdb37f44a3ae18f6d082343b9f2405",
-    "date": "2026-10-18"
+    "hash": "fb17da3a60c6c79a4e6c9f8309314ee3",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/notes": {
-    "hash": "6a14f524d8f91feddf1bae963fc7be8c",
-    "date": "2026-10-29"
+    "hash": "0c14277041241d7015c7e85b0b4ef915",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/people": {
-    "hash": "734fc567ceab9852548bb264899b23f2",
-    "date": "2026-10-29"
+    "hash": "79fa86f7952dd5107839781ce1439680",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/practice": {
-    "hash": "5c71ad7abae0390035ebb6d3df997950",
-    "date": "2026-10-29"
+    "hash": "67fa5231fce7f754d6bbdb1d4de19480",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/ai-brand-strategy": {
+    "hash": "a1e7f8e1da93549af83a67328cbc45bb",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/brand-audit-consultant": {
+    "hash": "c2696a8aa114f91c6304fe09c67cf087",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/brand-positioning-consultant": {
+    "hash": "aa574e2cefe6ee355139a6bd4ccf41a6",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/brand-positioning-for-startups": {
+    "hash": "039a9f4064c9dc4f26de342d2422ab2b",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/brand-strategy-consultant-for-founders": {
+    "hash": "22dfeeef613edae638b820b9933e1b38",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/fractional-brand-strategist": {
+    "hash": "6e5a79c2a8616843649761ff12732542",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/fr/practice/fractional-chief-brand-officer": {
+    "hash": "47f4c3e4a7f2a653a29868a9c01a5b52",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/practice/method": {
-    "hash": "c6f3cb02fd6e4e13b7a928ca5eda8a08",
-    "date": "2026-10-18"
+    "hash": "60ddf01aa9e99bd5f15521e0b9432011",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/start": {
-    "hash": "d4ae3d96004f001961173f2c787ba7db",
-    "date": "2026-11-15"
+    "hash": "852b92bf4ada7643fc8ad1e612dff7d5",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking": {
-    "hash": "2270b8f8c704cb868e75dc548694414b",
-    "date": "2026-10-18"
+    "hash": "bb8c462b7ae0a9eae72ea4d9a581eed2",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking/diagnosis-before-prescription": {
-    "hash": "f10a2bfa64929e4249b16149d821ddfc",
-    "date": "2026-10-18"
+    "hash": "2d8d11fb4c0373c13c40696f1d9d9ba2",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking/holding-a-decision": {
-    "hash": "fa953960bfa52133cb18be62a0466c58",
-    "date": "2026-10-18"
+    "hash": "6a4e428fc375337f3889e5daaeb6dedc",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking/one-page-many-arguments": {
-    "hash": "b0c9b8d2c58555efbd5152552a40782f",
-    "date": "2026-10-18"
+    "hash": "2b113e4b8cb3a894a410abb806c824cc",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking/the-brief-before-the-brief": {
-    "hash": "b89098e1c578b64f081d3d8f68fb23c2",
-    "date": "2026-10-18"
+    "hash": "18d67e36223c640e54dc0b1112b3ed94",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking/the-collapse": {
-    "hash": "e57dc2a6227e6961ea84db0b892ba877",
-    "date": "2026-10-18"
+    "hash": "748b1617e8264b126a2ced755d27e949",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/thinking/what-automation-should-earn": {
-    "hash": "00b976cd65adca3cb2e442af3ae0f7a3",
-    "date": "2026-10-18"
+    "hash": "f21d4f1e0a4be3cbaafa92ea4ea29cdc",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work": {
-    "hash": "32e29835c563e7cb3ea68c55623be125",
-    "date": "2026-10-29"
+    "hash": "9380eef7a4e4b2c0a16b3bf0125a416b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/3kool": {
-    "hash": "c91bf962eda9d7773467230457c9abe1",
-    "date": "2026-10-18"
+    "hash": "e7f3fc0f21da02ca493e7bfac172ff1d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/africa-business-school": {
-    "hash": "752ee6aa10b1cb1e041f6c49f3d8b8a6",
-    "date": "2026-10-18"
+    "hash": "ba7048b7cc3290c0d35c3cc15d44fd26",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/anderson-silva": {
-    "hash": "8a9bbfbc169ea53911fa2ddde3e6d3f8",
-    "date": "2026-10-18"
+    "hash": "bd8883833df89562c307be8b55e17f5b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/arroz-con-pollo": {
-    "hash": "9b977cb7d2532f3dd1cc58416e23fe8e",
-    "date": "2026-10-18"
+    "hash": "625831ac85fabde8024ddbd64623abce",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/arts-dao": {
-    "hash": "7a257deea5097a67f6fa58fcf4dfcb84",
-    "date": "2026-10-18"
+    "hash": "1f4b570006fdf20de8b56266c61d5b5f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/arts-thread-gdgs": {
-    "hash": "7179c9c74ad28d8c3901aa91afdb102c",
-    "date": "2026-10-18"
+    "hash": "65b2297d60a9f5314fd2a62c444c65a1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/audi-driven-by-art": {
-    "hash": "5d49e431888d3580ffd8c7a14ae29985",
-    "date": "2026-10-18"
+    "hash": "7ac932f4cd29e6a1fac8050c3ef05acc",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/baccarat": {
-    "hash": "887d2b9fb8e94bc23299c0ca9d8e23c4",
-    "date": "2026-10-18"
+    "hash": "86a016ff2394583e3189b8ae039e245b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/bananaconf": {
-    "hash": "78765df123d3dbd322b39017a6053531",
-    "date": "2026-10-18"
+    "hash": "1ff3fe2e605ca743f180d5d2897051b1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/bananacorp": {
-    "hash": "0271bd5a5af8a017f87469510a3da839",
-    "date": "2026-10-18"
+    "hash": "cdd8a3ccaee9bbe0aeeb5ae2fa555533",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/beachcomber": {
-    "hash": "3694a3aafebf1cd6bd07dfd1d0868212",
-    "date": "2026-10-18"
+    "hash": "de480f45aa745d59d5c64abe2474910f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/beyond-catstore": {
-    "hash": "d972601fc26972b1164e06847ac5ba76",
-    "date": "2026-10-18"
+    "hash": "2bab32dca5d2a311ce5f55f1f54d542d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/brandos": {
-    "hash": "fe7298536f8811035f731ce4b3a0a020",
-    "date": "2026-10-18"
+    "hash": "d79eefb63e83e885b1e35cefcc5001e7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/bugatti-asprey-nft": {
-    "hash": "3e00e00183defab3204bf0b4a0084d83",
-    "date": "2026-10-18"
+    "hash": "0de0a8147684a24ef8194dca23cc2b80",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/charly-palmer": {
-    "hash": "1d4d62008b13e91bc39bde505020b422",
-    "date": "2026-10-18"
+    "hash": "30b636a4bbd0d2f9f47e1e23c8b8725d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/creative-forum-ljubljana-2018": {
-    "hash": "35d5b48f779f3e14348bc093113947c4",
-    "date": "2026-10-18"
+    "hash": "802f27cd518247164436563b691c097c",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/destination-evasion-maroc": {
-    "hash": "a03b2e882bcf94a2267dae313e401e1b",
-    "date": "2026-10-18"
+    "hash": "5a3cf6a11188ec20058dd13f1d3fa7e0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/diesel": {
-    "hash": "3f0262c72f8b6956a18558366b63315f",
-    "date": "2026-10-18"
+    "hash": "8bbd24d9d29bbb2e3da331a1aee9c357",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/diptyk": {
-    "hash": "7aee76c30e7257296ba882348f6b06e4",
-    "date": "2026-10-18"
+    "hash": "9d27a8c12fe986fa647887720dc68dc6",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/doc-hygiene-usa": {
-    "hash": "6cf179365114965e8976b653ab79c4a7",
-    "date": "2026-10-18"
+    "hash": "925a890306d7f3923c059a544bd12e3d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/dubai-holding": {
-    "hash": "73424c577e9013c01b2af03b245655bd",
-    "date": "2026-10-18"
+    "hash": "0bc9dcf6f98be1fabe8a232f531a831b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/energy-cube": {
-    "hash": "92f8a5c358a16e41b96430ec213c96ab",
-    "date": "2026-10-18"
+    "hash": "2583c8f83803c2b66085ed496506ac9b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/es-saadi-theatro": {
-    "hash": "83fbdc7544a8fe072a68c332ee7c35ed",
-    "date": "2026-10-18"
+    "hash": "345669a7d6dc17d17a40887aeba67272",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/eu-unido-creative-mediterranean": {
-    "hash": "183cc0b6b61c1f82faa244d5bc5e7a85",
-    "date": "2026-10-18"
+    "hash": "0201f40a2bd5309180015017cd5530d0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/european-web3-organization": {
-    "hash": "826e5f5dc86f0b65f2e782006f8fa05d",
-    "date": "2026-10-18"
+    "hash": "ec38de549e34448a94e8a0cf22947dde",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/french-tennis-federation": {
-    "hash": "9f6072db140565de51c9471d2ee82e2b",
-    "date": "2026-10-18"
+    "hash": "7f83847e36a5990785675271c7228a85",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/full-index": {
-    "hash": "008588ee13c7da589cf4c8cd93d68755",
-    "date": "2026-10-18"
+    "hash": "fde779445acb6f7627f0ce1794a2bb56",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/hanoot": {
-    "hash": "a5cc281de7dbb9059254118424bde5e4",
-    "date": "2026-10-18"
+    "hash": "fd72819174210e92e4015381919ab735",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/harvest-festival": {
-    "hash": "dd475f29948ee759de37ecffd2094c91",
-    "date": "2026-10-18"
+    "hash": "cdb281bf4c8c6dfcc6691288f1dc7593",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/high-atlas-foundation": {
-    "hash": "b887cb028348c2f757ca6210a7f0bd79",
-    "date": "2026-10-18"
+    "hash": "b7fb0f1a3cd3c44293b5ef6989da9f79",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/hivos-african-crossroads": {
-    "hash": "acf83b1194ab22151d812b56b9eca028",
-    "date": "2026-10-18"
+    "hash": "64bdabd177847bab1c02a61ddf5a77ad",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/hiya-magazine-paris": {
-    "hash": "ca6381849153d3841c0e52c66a58c11a",
-    "date": "2026-10-18"
+    "hash": "e8bbce2106f916df6aea9a208d85fffe",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/houna-design-talks": {
-    "hash": "39992d174c05be6294448cfc86812719",
-    "date": "2026-10-18"
+    "hash": "c653818f07569484b22d322e950e1a69",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/hult-prize": {
-    "hash": "520eb538575872e91113371f8adbb456",
-    "date": "2026-10-18"
+    "hash": "e2e4845a45787627a8185ced2aee8289",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/iom-compass": {
-    "hash": "42ccf93951c3890afa6c248aa7673387",
-    "date": "2026-10-18"
+    "hash": "b78380a4d4500fe77c298787b0c65965",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/jolt-qatar": {
-    "hash": "6f3462dd43ca0774491346be3d40f6fd",
-    "date": "2026-10-18"
+    "hash": "6a99e1d0e2d89ba7173fd541987b6ce3",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/kareem-abdul-jabbar": {
-    "hash": "5e337c6cce292cd2d2cda562b971ac87",
-    "date": "2026-10-18"
+    "hash": "fac25ddbf688b80eaf2ccb54e7b3df83",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/kechnight": {
-    "hash": "0ae3ef894adfe3fd3bbb8a9d9ed622b7",
-    "date": "2026-10-18"
+    "hash": "ca367a6869123b5c6718f7afb226a222",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/kleanops": {
-    "hash": "69084041187fd78a954add23c82c349a",
-    "date": "2026-10-18"
+    "hash": "903d32b38a828e9f248d437162ef01f5",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/la-cuisine-de-mami-bahia": {
-    "hash": "2e201b2a94fce54d060101ba9dc68082",
-    "date": "2026-10-18"
+    "hash": "585be4f3b6f348a0ccb79e507eb68b6f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/la-lakers": {
-    "hash": "7d32242d6ff668fe3129d31a969a4a68",
-    "date": "2026-10-18"
+    "hash": "2c54de4607f0e7ab8ab8d497963d6d28",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/la-minute-creative": {
-    "hash": "fc17c4efe5346148e77d5155fbca031b",
-    "date": "2026-10-18"
+    "hash": "97d6a1cb56fc8495f246f655d748604b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/laly-couture": {
-    "hash": "19cd378aaf6f0a42382853547a3dd607",
-    "date": "2026-10-18"
+    "hash": "7b07d2b6df0ba1717785504151436c18",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/lamanche": {
-    "hash": "414646ef740202be1ffce48fe74258db",
-    "date": "2026-10-18"
+    "hash": "a17d0dce6d4185320ff55b3dd3a9dbcb",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/lit-action-usa": {
-    "hash": "03787ab8bc466ae00597b7d139fb815e",
-    "date": "2026-10-18"
+    "hash": "f99303be68a0a177f3cfc6777ecc84d7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/marrakech-creative-interiors-cluster": {
-    "hash": "fa15632814057ea1fbcfb49be03c5f7e",
-    "date": "2026-10-18"
+    "hash": "f48342887a0c58310ae9984e18cd4bdd",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/marrakech-du-rire": {
-    "hash": "18447a4b998cf866995e9c92a27b521b",
-    "date": "2026-10-18"
+    "hash": "fd391eb4d514e7163fba9d6e4be879b0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/marrakech-poker-open": {
-    "hash": "a0a86859e9c032f3e034d611772ae5a7",
-    "date": "2026-10-18"
+    "hash": "bf65d408ecbd1b95cc389be2d82f2c49",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/mobile-photography": {
-    "hash": "d71e1d887e627d74f77b03a295a1744e",
-    "date": "2026-10-18"
+    "hash": "e29622cf302f2a28b69cf96f3f4ffa51",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/moodys-medicinals": {
-    "hash": "5cf947baa22eaac5077cbbcc015e6fa0",
-    "date": "2026-10-18"
+    "hash": "e3f3940329cafa5341090dba07aa2185",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/myah-bay": {
-    "hash": "83036be10e13ca1e00ada6071b6ec3aa",
-    "date": "2026-10-18"
+    "hash": "bb090421c757b0e5eb2b62c56b5b71c6",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/mysticspur": {
-    "hash": "3c58b3a8e0d7f99db119af4692975e2b",
-    "date": "2026-10-18"
+    "hash": "d7e1f957a166ae6bd50f4cdd65a8df12",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/nception": {
-    "hash": "459910bd370b5c6c913ed3496b359c97",
-    "date": "2026-10-18"
+    "hash": "b28abcb9c468059bc99d312ea4b1c4a8",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/nepad": {
-    "hash": "3d2acf9033ab67361eca44251cdb207a",
-    "date": "2026-10-18"
+    "hash": "5a6d1b355515c526cf4a5c370f616d54",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/nft-liverpool": {
-    "hash": "f399e48e9cb9ffd66a6bfcbe53f94ae9",
-    "date": "2026-10-18"
+    "hash": "50ab4f16dcc7aeeca04a101a6c0021be",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/nft-nyc": {
-    "hash": "4ad0abe4ca7463b4b7ef2aee3ab4e2ce",
-    "date": "2026-10-18"
+    "hash": "26d10a714746674d3fe70cc874008e5b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/oasis-festival": {
-    "hash": "1eb993a889ddb7d21e6a9cc1e65977e9",
-    "date": "2026-10-18"
+    "hash": "536c738dd50b54a200ce533fcc53ccb7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/ocp": {
-    "hash": "09c57cb8b3ad35696faea5abe74585cb",
-    "date": "2026-10-18"
+    "hash": "8142cd84fabc2c7141f3cbbfc5139397",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/oif-francophonie": {
-    "hash": "02e887185c70df86f615a3f891bc5cd8",
-    "date": "2026-10-18"
+    "hash": "753bdc61c4f21bf919c10d69bbbfadf9",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/qisas-rbati": {
-    "hash": "2deb6c9e188d93cd6791ed31893db7ca",
-    "date": "2026-10-18"
+    "hash": "fbcb1ca701ee7d9b8e9a3824bc474e7a",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/quantum-branding": {
-    "hash": "fe771f34eed3fbe3c49e8006bead5779",
-    "date": "2026-10-18"
+    "hash": "351f0616d325781b012240021a4844c7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/rapp-esen": {
-    "hash": "3427e5374cca1acee94a73aba4bd4a81",
-    "date": "2026-10-18"
+    "hash": "bcb259eeaf0e11ac99498b33912ea562",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/rbmg": {
-    "hash": "5c8f541fd7792eda2657df8f1c8d02d8",
-    "date": "2026-10-18"
+    "hash": "42718a5b1f802c6dc1a687bf1a6d4ea3",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/red-cross": {
-    "hash": "f2e23b9e42dfda6bdfefa5ccad858271",
-    "date": "2026-10-18"
+    "hash": "0921ff2041c2872efebf309418141a46",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/selvaggi": {
-    "hash": "27fc0059b39941c4da17aaee1e7fb439",
-    "date": "2026-10-29"
+    "hash": "b62d4cf02a7bc02864be472d0b23f64f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/sergine": {
-    "hash": "e68cee44757d7d72835129674ee0dc90",
-    "date": "2026-10-18"
+    "hash": "30b476c2558d71ac76b9cd360aa16c63",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/stan-wawrinka": {
-    "hash": "feeb39f1de5ed20bd9d64b06104c081c",
-    "date": "2026-10-18"
+    "hash": "c56cf8799ded73f1dc0ed3b48b5888e1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/street-view-inside": {
-    "hash": "04708a1cab3d35029362de37d975a318",
-    "date": "2026-10-18"
+    "hash": "832cc6b0e162aba40caf8a1517be6d7f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/suite-club": {
-    "hash": "fe35441163cbaf6df8258f41e95dd87c",
-    "date": "2026-10-18"
+    "hash": "1dfbebd06043f7ac2694893b451a5daa",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/technikart": {
-    "hash": "a7555e48a5894ed7417c52cc5b217351",
-    "date": "2026-10-18"
+    "hash": "1353c2c854ccf06c7f27f36a75712b39",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/the-future-fashion": {
-    "hash": "e07ee1e41b3622c3abdc580bf027d522",
-    "date": "2026-10-18"
+    "hash": "e90cc0355c29638dba6395fe07fb2493",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/time-web3": {
-    "hash": "e7cfbb297dfbe61cb42e22c4dafbd251",
-    "date": "2026-10-18"
+    "hash": "fbec81e209e463c5c61f9138a4b7d7bd",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/timeline": {
-    "hash": "f93e531a770e7b94d7abca901e4aac2a",
-    "date": "2026-10-18"
+    "hash": "c96bbc95e754d75211b9c575ae3ef8be",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/tribalist-africa": {
-    "hash": "f46c88fee2aa44f3bbad173ab5e34ce8",
-    "date": "2026-10-18"
+    "hash": "bd854849a686b513e14454654ef6bd1e",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/trnscnd": {
-    "hash": "1a5b9224dbb573419dd5ff5396a84e21",
-    "date": "2026-10-18"
+    "hash": "7a6e6f3841bb1d3a9fec8aba08133a18",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/tv5-monde": {
-    "hash": "f66cc6e2ce7196ad3c14b60d0a53db82",
-    "date": "2026-10-18"
+    "hash": "cc12585d058872ae416f39aa3c3cc71d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/un-women-pwe": {
-    "hash": "e7cf1d2d6cff59d6f4ad73915e877568",
-    "date": "2026-10-18"
+    "hash": "09f9a31b393f04c4ea086b432097178a",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/unido-creative-mediterranean": {
-    "hash": "3c68e64a9d5125af19f0af94068aa6c8",
-    "date": "2026-10-18"
+    "hash": "b25ee2c3ac14237ad71a793b0f8321ad",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/unitar": {
-    "hash": "676f62f04edc36e5ba20e18d8d068e64",
-    "date": "2026-10-18"
+    "hash": "17f5f646d3e92aba707fc6bbc75bad8d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/unlimitart": {
-    "hash": "57e37933bbbe6bd5225e7da05cc2ce88",
-    "date": "2026-10-18"
+    "hash": "ac46d4f891b1455de1e012a1bc6b282d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/unov": {
-    "hash": "c617ff7708a4e39e23f527b6c16788b4",
-    "date": "2026-10-18"
+    "hash": "cf06b3d31ad8f16e603e8a1f34295206",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/usaid-career-centers": {
-    "hash": "bd36070303f5a921f4cc381f98030783",
-    "date": "2026-10-18"
+    "hash": "edf4e3f39e6b64f7e0c4c929795d7247",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/verne-jewels": {
-    "hash": "673831c4339234e1ccb3b9008177b541",
-    "date": "2026-10-18"
+    "hash": "0d7a404129f9ec052b11834575976156",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/water-hackathon": {
-    "hash": "4cbe88db6e31c559749feb4015cf4cca",
-    "date": "2026-10-18"
+    "hash": "9e23fafdb0b09bb16af30f4cc2840bc5",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/who": {
-    "hash": "440fc6a42d2b32883294caa3c2475a90",
-    "date": "2026-10-18"
+    "hash": "9c15ff82b62c1a36cf0481ca1fa92c37",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/would-jamaa-el-fna": {
-    "hash": "d6a58e8b06bb101f63e29f619c3d3a9e",
-    "date": "2026-10-18"
+    "hash": "73636e4e05be2beecb191ef9d9252623",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/wow-protein-donuts": {
-    "hash": "7dc49323797e1dcd95751340a0baeda2",
-    "date": "2026-10-18"
+    "hash": "c232fdcef56b8532b200e42231cedae0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/fr/work/zone-aire": {
-    "hash": "563766c6df6c7852106bce77f019a4b3",
-    "date": "2026-10-18"
+    "hash": "defbb6da00689061b63a785fee8afbfe",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/lab": {
-    "hash": "cc800d8c98479292544b6b3917677873",
-    "date": "2026-10-18"
+    "hash": "e5d90e00b3d4c979722d3b24c005a308",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/lab/signal-scan": {
-    "hash": "f1bfd4245ba0d7316cdfa2b806564b67",
-    "date": "2026-10-18"
+    "hash": "45de8b8897eaf5272726c70e956211e3",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/lab/the-brief-before-the-brief": {
-    "hash": "dfa1e291514e3509aa3ee662b235b62e",
-    "date": "2026-10-18"
+    "hash": "021f8bd7fe0a51bba40ed6c386c5ff2d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/notes": {
-    "hash": "41811a6c973fb0a20ae80660454a76d0",
-    "date": "2026-10-29"
+    "hash": "bf01cdcda9e98d33a1c8eb3c6513c3c0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/people": {
-    "hash": "1c1e4fb160b862ec12b165263248b703",
-    "date": "2026-10-29"
+    "hash": "85512e7ced80196123451cf35b84336d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/practice": {
-    "hash": "491c27fa7f01e1a82a9fa302db5c627b",
-    "date": "2026-10-29"
+    "hash": "c38ed51fa6abfa125c4012d4298bc9b9",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/ai-brand-strategy": {
+    "hash": "7c26ab0bc65f6411a1787e9219f3b0c4",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/brand-audit-consultant": {
+    "hash": "abde2ab95a69fd8f37a0703f5f258602",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/brand-positioning-consultant": {
+    "hash": "e7040d472099bbe49f6c0f936c66b06b",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/brand-positioning-for-startups": {
+    "hash": "f4582ba991b97c1295924c5b42b8c339",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/brand-strategy-consultant-for-founders": {
+    "hash": "a1fa32c0da610fa8f23150dfcd239b2d",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/fractional-brand-strategist": {
+    "hash": "7fbcd9a704e0d08fd6e9ed507fcbd1e7",
+    "date": "2026-12-24"
+  },
+  "https://thequantumbranding.com/practice/fractional-chief-brand-officer": {
+    "hash": "6f2114f46bf1ef0bc1bc8d317b592596",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/practice/method": {
-    "hash": "a2f8627010324bece75a72d5585bd032",
-    "date": "2026-10-18"
+    "hash": "5ee7194717543c2657fd64b94c96fb6c",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/start": {
-    "hash": "caf4049f32cf4a55ac263d19ef9df821",
-    "date": "2026-11-15"
+    "hash": "808039ee7b5595d664bf4d6880c9fe54",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking": {
-    "hash": "cb9676e61c3c7f53c03c3e94fcc0bc16",
-    "date": "2026-10-18"
+    "hash": "896151018b6988c43d23dabb38fe9900",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking/diagnosis-before-prescription": {
-    "hash": "b0cef293877ea1e5afc52aa6274bcffc",
-    "date": "2026-10-18"
+    "hash": "7a921dbafd61a4d0869d9c7a453ad89b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking/holding-a-decision": {
-    "hash": "15a1638f2e64b42a3a839c8b69e5bb9a",
-    "date": "2026-10-18"
+    "hash": "4e96f5daaa0529f8da81434c9c79fad1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking/one-page-many-arguments": {
-    "hash": "7d21b0a1893a5a2440820197d7296e06",
-    "date": "2026-10-18"
+    "hash": "1b84355e5735127b7a13559e0eebecc5",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking/the-brief-before-the-brief": {
-    "hash": "0780fdc7eea84c35dc70fb9182ee0f51",
-    "date": "2026-10-18"
+    "hash": "ae73ef571ab14412472bcf258c187145",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking/the-collapse": {
-    "hash": "028309972cfdf22f1fc016369c1238d4",
-    "date": "2026-10-18"
+    "hash": "5512750bb500f6d736b60cdc21d94850",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/thinking/what-automation-should-earn": {
-    "hash": "2317d3c99d826fbe5c65f46d956702ce",
-    "date": "2026-10-18"
+    "hash": "d4f7ba659d89fbb0f7742e863db8eb91",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work": {
-    "hash": "de048c69c113ede78edc46c4fcb23f34",
-    "date": "2026-10-29"
+    "hash": "c5512304d0dda029d12b6b6ba08ff2bd",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/3kool": {
-    "hash": "a231acdc8939aac909fc162e8fb03a8a",
-    "date": "2026-10-18"
+    "hash": "9bfd094772a54153b3a348d5b908a083",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/africa-business-school": {
-    "hash": "7e2bbf79875b695197ae0f92f0b9fe35",
-    "date": "2026-10-18"
+    "hash": "0e0d75fa0ea376d80a8837b091124ad0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/anderson-silva": {
-    "hash": "d6384c1ac8035b8a30eb7d8112ecd243",
-    "date": "2026-10-18"
+    "hash": "8eaad8262e90cbf26cdc4304e5a1cded",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/arroz-con-pollo": {
-    "hash": "679577d495c80ff90f8180c16bab509c",
-    "date": "2026-10-18"
+    "hash": "3369f8999074afad9d0663747c425119",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/arts-dao": {
-    "hash": "8e97784632570b6e51a37611b30a8dee",
-    "date": "2026-10-18"
+    "hash": "2ed60a5eef15fd61ad8bb236eb2c10ae",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/arts-thread-gdgs": {
-    "hash": "f968ca30e24d4f080113b13bf8d48ed6",
-    "date": "2026-10-18"
+    "hash": "6b8672724c0d2084393ac9da9fafe6e1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/audi-driven-by-art": {
-    "hash": "290d96e417fe610704a5b758974bdff6",
-    "date": "2026-10-18"
+    "hash": "39de7cf2c02057134ce4b69b5fd73ca1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/baccarat": {
-    "hash": "fb6a1ebcaddd7d1a59ec0688ce4874e1",
-    "date": "2026-10-18"
+    "hash": "8d122732d70dfb4156d3603a25d7658a",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/bananaconf": {
-    "hash": "05e61f7d253da895d633528a0b7b96fd",
-    "date": "2026-10-18"
+    "hash": "0b9249cb1591db3f56e15659c724421b",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/bananacorp": {
-    "hash": "df780aaa4d183a47414179396b1b245a",
-    "date": "2026-10-18"
+    "hash": "27d817ec124e1c2f91a496755047c8a1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/beachcomber": {
-    "hash": "b3c205034f6e9a8653a81fa856b2d021",
-    "date": "2026-10-18"
+    "hash": "88db8b6eaf77615718efe36ef329f873",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/beyond-catstore": {
-    "hash": "894ff901f8bbf3a419ed0c2d908e9204",
-    "date": "2026-10-18"
+    "hash": "f818a7735617f46d7d2d05295338d592",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/brandos": {
-    "hash": "c9f6502dcf84187a3ef0fe688f6d0911",
-    "date": "2026-10-18"
+    "hash": "b329a4b343e900298991f70dc25cf617",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/bugatti-asprey-nft": {
-    "hash": "18eff6c8d9950fee6c4c09a033baa944",
-    "date": "2026-10-18"
+    "hash": "bbb16f0588224c6deb88e10874d6acef",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/charly-palmer": {
-    "hash": "e6c0793c2a665ae3afa4775030dcd04a",
-    "date": "2026-10-18"
+    "hash": "8e46080d086a8d95500c296653cffa20",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/creative-forum-ljubljana-2018": {
-    "hash": "a0c43a7b52ec5f794b43c029e1273b29",
-    "date": "2026-10-18"
+    "hash": "da84ffb862bf8b9dbf28c00cd5075f3d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/destination-evasion-maroc": {
-    "hash": "ea29f6e19c2ab8898a109658f167ea9e",
-    "date": "2026-10-18"
+    "hash": "160b636d4d15e67e780bde92fd54c271",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/diesel": {
-    "hash": "8f37b9e79fc927eb704ec72460e419aa",
-    "date": "2026-10-18"
+    "hash": "c37fbe2b23cd609628d97a04dd87b610",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/diptyk": {
-    "hash": "2fb6f5966267c95d208e677a3fe8422c",
-    "date": "2026-10-18"
+    "hash": "113ce37d27e6cf733bd1821eb7a25848",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/doc-hygiene-usa": {
-    "hash": "4c40d1d6de771fcd4bf07a62b0148326",
-    "date": "2026-10-18"
+    "hash": "9ae81ca2cb7cdb6963a4e23da43417db",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/dubai-holding": {
-    "hash": "d7f2dfe6034eb0056fbf40d96b090cf8",
-    "date": "2026-10-18"
+    "hash": "2bbf78684cdafd301046acdc733504fe",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/energy-cube": {
-    "hash": "3576055db3c753fed4f9d2fea4c17124",
-    "date": "2026-10-18"
+    "hash": "1e0202356b6cabd70cc82c2a5b2d1ec3",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/es-saadi-theatro": {
-    "hash": "1fd7171f3eaadb7afc15d9cb2d0c9d35",
-    "date": "2026-10-18"
+    "hash": "e9510509b9c87b37acc0e9b2c710162f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/eu-unido-creative-mediterranean": {
-    "hash": "ca32284fc6cd0e2068b02df5247857a2",
-    "date": "2026-10-18"
+    "hash": "69b330e0b310ccd144e185d2d69b3b6a",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/european-web3-organization": {
-    "hash": "736d682dc6378317dd555eac7db3827c",
-    "date": "2026-10-18"
+    "hash": "fabda177fed7d6cb12ebe796369f8e13",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/french-tennis-federation": {
-    "hash": "a3e92afc051af2b201be40ac3c33d701",
-    "date": "2026-10-18"
+    "hash": "773267795888f09636f63e48f1674966",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/full-index": {
-    "hash": "afc5ec3a1bdfe7cfc88cd9a01905600f",
-    "date": "2026-10-18"
+    "hash": "df12605a0c37af59640f97b257c81d6f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/hanoot": {
-    "hash": "da3ec27503e25dfbb5db66b9c0b0ab85",
-    "date": "2026-10-18"
+    "hash": "20e3feacc8dd6de18c300887e737e4b2",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/harvest-festival": {
-    "hash": "3e22543a8beec65b5a6d31d2041374ca",
-    "date": "2026-10-18"
+    "hash": "67a5749ad9ec1ff5a2d9d4f2c3eea8cd",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/high-atlas-foundation": {
-    "hash": "36df5082c278312c204b144dc231c259",
-    "date": "2026-10-18"
+    "hash": "39c2f89400d1b8cbadfabb26dd8069d0",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/hivos-african-crossroads": {
-    "hash": "a1d7e4e588da32340d6a158101d211da",
-    "date": "2026-10-18"
+    "hash": "888d668f2391f4a18eca1a57e7c402c4",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/hiya-magazine-paris": {
-    "hash": "e3d0706bd2715a5a75cb198a9e1d1ece",
-    "date": "2026-10-18"
+    "hash": "5c76036d9e95754964a95638c191ce15",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/houna-design-talks": {
-    "hash": "d817a10ac2ec193a68abc8d5d39b7019",
-    "date": "2026-10-18"
+    "hash": "7697fffd8adb6d31731af9f4f45e293d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/hult-prize": {
-    "hash": "3e4ddf29023acad3cebb7f9f88a667e4",
-    "date": "2026-10-18"
+    "hash": "55edbf87ae6a9087d84543002b5eaec6",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/iom-compass": {
-    "hash": "a239eb9537de26f8c92adecb4d4d52dd",
-    "date": "2026-10-18"
+    "hash": "6566b522914f5861e03441fd3c0b646f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/jolt-qatar": {
-    "hash": "56aba426113edc8ed392d74fa927b195",
-    "date": "2026-10-18"
+    "hash": "da08d15131f639ee6b0ee4fed0815368",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/kareem-abdul-jabbar": {
-    "hash": "ae950d2738c312f3ea684249ee522f00",
-    "date": "2026-10-18"
+    "hash": "f4ea838845f1d786f4b3ba2a7ad84128",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/kechnight": {
-    "hash": "4f4bb60b25df2ba012048561c8d3dd31",
-    "date": "2026-10-18"
+    "hash": "4f606e4627b71cbd5073515af3f2a8c7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/kleanops": {
-    "hash": "fdb015cf25c272c1cebede9e2afe5bf3",
-    "date": "2026-10-18"
+    "hash": "5c864bb20050922e26213d66d0a047a5",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/la-cuisine-de-mami-bahia": {
-    "hash": "1f2ce70ecef5ab4802f9ae74bceee212",
-    "date": "2026-10-18"
+    "hash": "24588027c4e97471dd34794b498f738e",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/la-lakers": {
-    "hash": "09ba824fa6d907ca83c08cb99cbaf60a",
-    "date": "2026-10-18"
+    "hash": "a296948ee72223eea4b2a3c9224d6f52",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/la-minute-creative": {
-    "hash": "4e285fa88c9495fddc8bfbe14e7562dc",
-    "date": "2026-10-18"
+    "hash": "4ec59e5cab880f2b1213bfdd41687d62",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/laly-couture": {
-    "hash": "05a009b869ca36e06913d75c65f37d8b",
-    "date": "2026-10-18"
+    "hash": "655e41777be9d1b0763c41a0ec5090f1",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/lamanche": {
-    "hash": "740e6a9585eac00b24d7562f7dc747d3",
-    "date": "2026-10-18"
+    "hash": "bbf478ebb39c656f85916b818fc9cb63",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/lit-action-usa": {
-    "hash": "24e09ca575b0f9e65704d53850a61f8f",
-    "date": "2026-10-18"
+    "hash": "d74028123eaa033a6a372f3a53169b98",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/marrakech-creative-interiors-cluster": {
-    "hash": "866707501e6971d4a2eef046ccb035e7",
-    "date": "2026-10-18"
+    "hash": "b058b4c7133ad4a42e8a414eef3fdffb",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/marrakech-du-rire": {
-    "hash": "22450371f7f71f5e4964bb49e8301d72",
-    "date": "2026-10-18"
+    "hash": "44c298e4148f062a037e4bde2a4512c4",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/marrakech-poker-open": {
-    "hash": "8d73888b572867ae385d02cba18ab972",
-    "date": "2026-10-18"
+    "hash": "13de2badd5718f32d5de46ff6acdd43e",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/mobile-photography": {
-    "hash": "b89270c7689f0d19159e8184f8c95400",
-    "date": "2026-10-18"
+    "hash": "a5654a5ae9df1de260e5779b5f0e0d99",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/moodys-medicinals": {
-    "hash": "fcd313328815587cc5e35a70f3e0eaca",
-    "date": "2026-10-18"
+    "hash": "534880880de457c8e055249bd31e621c",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/myah-bay": {
-    "hash": "f2cf022654ccd5ba0e9e352d3d739cdc",
-    "date": "2026-10-18"
+    "hash": "2c2d7c813fe393749d2073e5bbc8b52a",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/mysticspur": {
-    "hash": "9a5d4a34b0f6b49b0fe37e17a9140bba",
-    "date": "2026-10-18"
+    "hash": "569524d24f7bc412a4ffafffc84744f8",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/nception": {
-    "hash": "50307db39e16ff8f09c6a51dacd73b85",
-    "date": "2026-10-18"
+    "hash": "75afc21cf650270dbeb82c52656dcbff",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/nepad": {
-    "hash": "209e43b34ed5f261936103c392581b3c",
-    "date": "2026-10-18"
+    "hash": "ce0f68ff2c036c2989cc400c8425c5bb",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/nft-liverpool": {
-    "hash": "ab57b0c5510b1bdee7674c6b78368ef9",
-    "date": "2026-10-18"
+    "hash": "4241a31761e189117042797d1e2a3f0e",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/nft-nyc": {
-    "hash": "261808c289f67cc8eb0c17e065c5700b",
-    "date": "2026-10-18"
+    "hash": "ed8861018ca155cdd8db7a50f9c5b94f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/oasis-festival": {
-    "hash": "4c0b012a6d47776cf1f348610c473f0e",
-    "date": "2026-10-18"
+    "hash": "441f3317e434dc5e0f92a756dc8a0e3d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/ocp": {
-    "hash": "f17474218e610d7e92e9ed425af4a497",
-    "date": "2026-10-18"
+    "hash": "ec56eb6320f511f746215f2d5b019417",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/oif-francophonie": {
-    "hash": "c7684732e912a32e9dd08fbd1282cee8",
-    "date": "2026-10-18"
+    "hash": "b10e7b5a293234f55076aa85902dc2a6",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/qisas-rbati": {
-    "hash": "347a98fe839ca8d4899cb3cfda5fd196",
-    "date": "2026-10-18"
+    "hash": "56c5b82e018ded96c3b9e0f1a4d7b43f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/quantum-branding": {
-    "hash": "a745226b8d47f17846c4fe83eb3f4576",
-    "date": "2026-10-18"
+    "hash": "f7442b5375c58fcbd6abdaab3d67128d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/rapp-esen": {
-    "hash": "652186c77e15cd392d7c9d01063b38f4",
-    "date": "2026-10-18"
+    "hash": "c1062091a1662847cfe729918409a880",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/rbmg": {
-    "hash": "a6e32256094b19ca53d9d5a7714e2cd5",
-    "date": "2026-10-18"
+    "hash": "a862f72621dbc7ab83574c6e06cc3286",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/red-cross": {
-    "hash": "c580c45dc3e598702beb22f80bba7bff",
-    "date": "2026-10-18"
+    "hash": "28942982f89e974cf718dc2dc66166c7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/selvaggi": {
-    "hash": "debc3a8e3065df04d80f6009ddb84419",
-    "date": "2026-10-29"
+    "hash": "c6542deacf46b6e241229668bc200aec",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/sergine": {
-    "hash": "835e5ebb55201230b41f63b068eb6b17",
-    "date": "2026-10-18"
+    "hash": "6989ab9d931e3cbca69fcca46e3f6eeb",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/stan-wawrinka": {
-    "hash": "580a1f069e283deb2e4a6486a17603bd",
-    "date": "2026-10-18"
+    "hash": "c039c25c39539eaa15eb1b16272446b4",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/street-view-inside": {
-    "hash": "8a3b63d41c1d8e3d827bbe9581749142",
-    "date": "2026-10-18"
+    "hash": "6ce2440c03bf84b7211cabe842e371ba",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/suite-club": {
-    "hash": "f05ac5631f6cc24aaa637af37542d8e1",
-    "date": "2026-10-18"
+    "hash": "7a0ce5dd91102db9876962a271e438c5",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/technikart": {
-    "hash": "998229596e87c83adfef3d59a8baab50",
-    "date": "2026-10-18"
+    "hash": "0c59d881c9f0afaebc3d6dd30f50f60f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/the-future-fashion": {
-    "hash": "de7f05bb69e9d22fe14bc90cc93a5975",
-    "date": "2026-10-18"
+    "hash": "a42e1e6be92ec7619c95c95a314ae253",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/time-web3": {
-    "hash": "b2b847db1719a3bfc2695b6c245d6248",
-    "date": "2026-10-18"
+    "hash": "298fab5a5ed543fc15433cf21aef535f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/timeline": {
-    "hash": "2b0569f7e2ddb1afebc6066765622bee",
-    "date": "2026-10-18"
+    "hash": "3cb87fb005223c0d23894088d4975464",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/tribalist-africa": {
-    "hash": "b7a75f1f34427b66c9016b55765a7b9b",
-    "date": "2026-10-18"
+    "hash": "829dd92a64ca40550eb32b46e574f19d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/trnscnd": {
-    "hash": "9d5252c5dbf19b1fab67b3979b15509a",
-    "date": "2026-10-18"
+    "hash": "703b391d548f26085a024bad607eab87",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/tv5-monde": {
-    "hash": "3a09f52689859c586ba6a256f28be373",
-    "date": "2026-10-18"
+    "hash": "bdc6ae28e0b46303b686981174774d1c",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/un-women-pwe": {
-    "hash": "2d83544d2698811f7a547b5cd36a3869",
-    "date": "2026-10-18"
+    "hash": "3e814ffcea93075b00f0503641ad7082",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/unido-creative-mediterranean": {
-    "hash": "69918af2783cb97853a91d9945f8b590",
-    "date": "2026-10-18"
+    "hash": "574845c31279d52add29a1c8eb9dbc01",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/unitar": {
-    "hash": "0729a2b1c9505cd4522008e621b199d3",
-    "date": "2026-10-18"
+    "hash": "b6b2b9d6f0649e8470dc2807ebe57079",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/unlimitart": {
-    "hash": "6d055ded073dde8eb451fc270d13104c",
-    "date": "2026-10-18"
+    "hash": "afb7b9327ba8454bc06abba04056ffd9",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/unov": {
-    "hash": "a134881bf71d3f7d6e8fcb0fdde176d4",
-    "date": "2026-10-18"
+    "hash": "d389ffd2f11ca629f7f76477a0dbd55f",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/usaid-career-centers": {
-    "hash": "6bb4a9604d51c7bf7c9d78b8676863f8",
-    "date": "2026-10-18"
+    "hash": "dd42555444e3803b1710aa5b83dc8267",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/verne-jewels": {
-    "hash": "029ec548f4abc9143417bf19dc644535",
-    "date": "2026-10-18"
+    "hash": "b04ef3915b7cb5a067522c1b90cdd632",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/water-hackathon": {
-    "hash": "358f7703dc9ae006668dbc1fc82764cc",
-    "date": "2026-10-18"
+    "hash": "8d5f0a9a167cd6ce2936db4b6d9bf36d",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/who": {
-    "hash": "8a6676390cda23025b873ab19f830852",
-    "date": "2026-10-18"
+    "hash": "de3e6ac7661ab36b16e632ea8a436765",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/would-jamaa-el-fna": {
-    "hash": "d28a0749b2382940bf19ec6552b69113",
-    "date": "2026-10-18"
+    "hash": "6cc3c2baa890527bf987ed254c795f65",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/wow-protein-donuts": {
-    "hash": "307b16cb0290c40581ff6892d9ffdec6",
-    "date": "2026-10-18"
+    "hash": "968a129877d0720aed78285fc89ef4f7",
+    "date": "2026-12-24"
   },
   "https://thequantumbranding.com/work/zone-aire": {
-    "hash": "4a3dbe38b5c62ef7eb18c4381674e3f5",
-    "date": "2026-10-18"
+    "hash": "c3c8e50d955934ebd64093ef0005b30b",
+    "date": "2026-12-24"
   }
 }

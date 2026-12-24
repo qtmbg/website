@@ -43,6 +43,9 @@ try {
  await page.mouse.down();
  await page.mouse.move(start.x+40-300,start.y+28+150,{steps:10});
  await expect(folder).toHaveClass(/is-dragging/);
+ // A hand that puts something down stops first. Letting go while still moving is
+ // a throw, and glides (24 December 2026, tests/motion-design.mjs).
+ await page.waitForTimeout(160);
  await page.mouse.up();
  await expect(folder).not.toHaveClass(/is-dragging/);
  const dropped=await folder.boundingBox();

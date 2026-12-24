@@ -24,7 +24,24 @@ archive and experience changes receive an October baseline.
 
 ## Identité visuelle canonique
 
-### Owner direction, 4 October 2026 — current direction
+### Owner direction, 24 December 2026 — current direction
+
+The owner asked for real motion design, much more fluidity and, above all, much
+shorter and sharper texts, with the idea and the art direction kept. The desktop
+of 4 October stays; it gains one idea of movement, taken from the method:
+several possible states settle into one. Principles, limits, files and pitfalls
+are in `MOTION-DESIGN-2026-12-24.md`: read it before touching
+`assets/desktop.css`, `assets/desktop.mjs` or `assets/collapse.mjs`.
+
+This lifts two limits below, for this direction only: finite entrances as the
+only motion, and the unchanged copy. Still in force: the palette, first person,
+no invented fact, verbatim quotations, JS-off and print readability, live reduced
+motion, no autoplay, no scroll hijacking, no external animation library.
+
+Copy stays short. One idea per sentence, the point first, no paragraph that
+repeats its title. When a text grows, cut before adding.
+
+### Owner direction, 4 October 2026
 
 The owner asked for the site to take the design of https://elenagonci.com/
 without losing any information. `assets/desktop.css` is now the only stylesheet
@@ -134,7 +151,7 @@ must not be removed by an editorial or routing change. Original illustration
 shading and the original project-cover colours are part of the reference.
 Do not reintroduce old slogans, prices or product naming with the artwork.
 Run `npm run test:restoration` to compare every page's text, metadata and
-links with `tests/fixtures/editorial-2026-09-14-career.json`, and to check boundary
+links with `tests/fixtures/editorial-2026-12-24-copy.json`, and to check boundary
 widths and reduced motion. Refresh that baseline only for an explicitly
 requested editorial change. Preserve the older baseline as a historical record.
 The owner explicitly requested tests, commit and deployment for this editorial pass.
@@ -211,6 +228,8 @@ npm run build
 npm test
 BASE_URL=http://localhost:3017 npm run test:browser
 BASE_URL=http://localhost:3017 npm run test:visual
+BASE_URL=http://localhost:3017 node tests/motion.mjs
+BASE_URL=http://localhost:3017 node tests/motion-design.mjs
 ```
 
 `public/og/*.png` and `public/downloads/*.pdf` are generated locally and
